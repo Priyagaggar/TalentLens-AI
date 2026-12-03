@@ -6,7 +6,7 @@ nltk
 scikit-learn>=1.3.0
 # spacy removed - using lightweight regex NLP to fit Render free tier 512MB limit
 # torch, transformers, sentence-transformers removed - using HuggingFace Inference API instead (zero local RAM)
-sqlalchemy
+sqlalchemy[asyncio]
 python-multipart
 python-dotenv
 pydantic-settings
